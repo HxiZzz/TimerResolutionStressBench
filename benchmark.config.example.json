@@ -1,0 +1,15 @@
+{
+  "values": [
+    5100,
+    5200,
+    5300
+  ],
+  "blockMs": 1500,
+  "rounds": 3,
+  "settleMs": 120,
+  "shuffleSeed": 1234,
+  "startIndex": 0,
+  "maxAttempts": 3,
+  "cooldownSec": 3,
+  "maxMinutes": 0
+}

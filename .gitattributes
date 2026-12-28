@@ -1,0 +1,4 @@
+# Keep every text file byte-exact on checkout (PowerShell 5.1 needs the UTF-8 BOM on .ps1 files)
+* -text
+*.exe binary
+*.zip binary

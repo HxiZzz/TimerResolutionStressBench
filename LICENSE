@@ -1,0 +1,43 @@
+MIT License
+
+Copyright (c) 2026 TimerResolutionStressBench contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party notices
+
+This repo's own scripts (PowerShell, C#, Python) are MIT licensed above.
+It does NOT redistribute third-party binaries:
+
+  * SetTimerResolution.exe  -  from valleyofdoom/TimerResolution v1.0.0
+      https://github.com/valleyofdoom/TimerResolution
+      License: GNU General Public License v3.0 (GPL-3.0)
+      Downloaded at install time by scripts/install.ps1 and verified by SHA-256.
+      Original binary came from amitxv's TimerResolution project (also GPLv3).
+
+  * The three CS2 FPS benchmark Workshop maps belong to their authors:
+      CS2 FPS BENCHMARK DUST2   (3240880604)  Angel / ONE MAN ARMY
+      CS2 FPS BENCHMARK ANCIENT (3472126051)  ONE MAN ARMY / Angel / FPSHEAVEN
+      CS2 FPS BENCHMARK MIRAGE  (3841143152)  danskyi (t.me/imdanskyi)
+    They are not part of this repo; you subscribe to them on Steam Workshop.
+
+  * The AutoHotkey project inevaskfthis/cs2-benchmark-loop was only read for
+    the idea of driving the maps via Steam's +map_workshop launch argument;
+    no code from it is included.

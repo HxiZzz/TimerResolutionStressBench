@@ -1,0 +1,21 @@
+# 运行时结果与临时输出
+/results/
+*.raw.log
+stop.flag
+status.txt
+loop.log
+console.log
+_smoke_*.csv
+
+# 第三方下载的二进制（安装脚本会重新下载并校验 SHA-256，不随仓库分发）
+/tools/SetTimerResolution.exe
+/tools/MeasureSleep.exe
+
+# 系统 / 编辑器
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
